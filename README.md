@@ -1,0 +1,1 @@
+# GeminiApi-ile-Belge-zetleyici
